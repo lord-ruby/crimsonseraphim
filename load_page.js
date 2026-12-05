@@ -6,6 +6,7 @@ function init(){
     var extra = ""
     if (page == "gallery.html") {
         const array = [
+            "ouushii.png",
             "ANGEL.png",
             "bafkreiagxpju6kz67e6fh2y4lx36d5limoko6jawdgoulhoia4phs6njcy.webp",
             "bafkreiaj5eqyyopisxmduowqgknjwnplwzz5cuvaspf46rbahws2jrpy5a.webp",
