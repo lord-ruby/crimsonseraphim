@@ -9,7 +9,6 @@ html {
     background-repeat: no-repeat;
     background-position: 50% 00%;
     font-family: "m6x11";
-    overflow: hidden;
 }
 #main {
     background-color: black;
@@ -21,8 +20,40 @@ html {
     top:-5px;
     border-style: dotted;
     border-color: red;
-    max-height: 930px;
-    overflow: hidden;
+}
+#main_sub {
+    background-color: black;
+    padding: 2px;
+    width: 150px;
+    min-height: 150px;
+    max-height: 150px;
+    color: white;
+    text-align: center;
+    border-style: dotted;
+    border-color: red;
+}
+
+#sys_sub {
+    background-color: black;
+    padding: 2px;
+    width: 190px;
+    min-height: 150px;
+    max-height: 150px;
+    color: white;
+    text-align: center;
+    border-style: dotted;
+    border-color: red;
+}
+#button_sub {
+    width:auto;
+    height:130px;
+}
+#center {
+    display: flex;
+    justify-content: center;
+}
+#button_link {
+    color: red;
 }
 
 #sticker {
@@ -50,13 +81,30 @@ html {
     position: relative;
     top:-55px;
 }
+#icon_large2 {
+    width: auto;
+    height: 40px;
+    padding-left: 1px;
+    padding-right: 1px;
+}
+
 #ruby {
-    height: 500px;
+    height: 130px;
     width: auto;
     position: relative;
-    top:-55px;
-}
-#buttons {
-    position: relative;
     top:-45px;
+}
+#ruby2 {
+    height: 300px;
+    width: auto;    
+}
+#img_sub {
+    display: inline-block;
+    background-color: black;
+    padding: 2px;
+    max-width: 400px;
+    color: white;
+    text-align: center;
+    border-style: dotted;
+    border-color: red;
 }
