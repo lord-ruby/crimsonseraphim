@@ -8,6 +8,7 @@ function init(){
         const array = [
             "ouushii.png",
             "ANGEL.png",
+            "ass.png",
             "bafkreiagxpju6kz67e6fh2y4lx36d5limoko6jawdgoulhoia4phs6njcy.webp",
             "bafkreiaj5eqyyopisxmduowqgknjwnplwzz5cuvaspf46rbahws2jrpy5a.webp",
             "bafkreibgymnk7qyd3ahk2mpwc6dqy6a6tt4lciuugekbwbovmx4fcyickm.webp",
