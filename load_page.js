@@ -100,7 +100,7 @@ function init(){
                 +
                 (page != "index.html" && page != "" ? `
                 <div id = "main_sub">
-                    <a href= "crimsonseraphim/" id = "button_link">
+                    <a href= "/crimsonseraphim" id = "button_link">
                         <img src = "buttons/home.png" id = "button_sub">
                         <br>
                         <div id = "button_link">GO BACK</div>
