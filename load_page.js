@@ -98,7 +98,7 @@ function init(){
                 <div id = "center">
                 `
                 +
-                (page != "index.html" ? `
+                (page != "index.html" && page != "" ? `
                 <div id = "main_sub">
                     <a href= "/index.html" id = "button_link">
                         <img src = "buttons/home.png" id = "button_sub">
