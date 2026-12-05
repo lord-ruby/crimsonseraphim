@@ -88,6 +88,7 @@ function init(){
                 <img src="abortion.webp" id="icon_large">
                 <img src="hrt.webp" id="icon_large">
             </span>
+            <br>
             ` 
             +
             extra
