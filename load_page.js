@@ -109,7 +109,7 @@ function init(){
                 +
                 (page != "system.html" ? `
                 <div id = "main_sub">
-                    <a href= "crimsonseraphim/system.html" id = "button_link">
+                    <a href= "system.html" id = "button_link">
                         <img src = "buttons/plural.jpg" id = "button_sub">
                         <br>
                         <div id = "button_link">SYSTEM INFORMATION</div>
@@ -118,7 +118,7 @@ function init(){
                 +
                 (page != "gallery.html" ? `
                 <div id = "main_sub">
-                    <a href= "crimsonseraphim/gallery.html" id = "button_link">
+                    <a href= "gallery.html" id = "button_link">
                         <img src = "buttons/gallery.png" id = "button_sub">
                         <br>
                         <div id = "button_link">GALLERY</div>
