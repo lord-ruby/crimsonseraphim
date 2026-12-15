@@ -6,6 +6,9 @@ function init(){
     var extra = ""
     if (page == "gallery.html") {
         const array = [
+            "new1.webp",
+            "new2.png",
+            "new3.webp",
             "ouushii.png",
             "ANGEL.png",
             "ass.png",
